@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">E PRAMUKA</string>
+    <string name="pangkalan_name">SMPI Atsanawiyah Cikadu</string>
+    <string name="gudep_info">Gudep 26.110–26.112 • Kwarran Cikadu • Kwarcab Cianjur</string>
+    <string name="cd_logo_pangkalan">Logo Pangkalan E PRAMUKA SMPI Atsanawiyah Cikadu</string>
+    <string name="cd_hero_banner">Ilustrasi Perkemahan Pramuka Penggalang Cianjur</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_logout">Keluar</string>
+    <string name="cd_sync">Sinkronisasi</string>
+    <string name="cd_add">Tambah</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="cd_approve">Setujui</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_copy">Salin Konfigurasi</string>
+    <string name="cd_play_video">Putar Video</string>
+    <string name="cd_download_doc">Unduh Dokumen</string>
+    <string name="cd_pick_media">Pilih Foto atau Video</string>
+</resources>

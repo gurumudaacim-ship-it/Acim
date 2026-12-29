@@ -1,0 +1,6 @@
+{
+  "name": "E PRAMUKA",
+  "description": "Aplikasi absensi, materi, kegiatan, dan dokumentasi Pramuka Penggalang Pangkalan SMPI Atsanawiyah Cikadu (Gudep 26.110-26.112).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
